@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MD SHEKHOR · HR &amp; Admin Professional</title>
+  <meta name="description" content="MD SHEKHOR, HR &amp; Admin professional in garments and apparel manufacturing. Managing people, empowering teams and building better workplaces." />
+  <meta name="theme-color" content="#121110" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+    HOW THIS FILE WORKS
+    This file is only the structure of the page.
+    ALL your words, links, skills and photos are in script.js (the CONTENT box at the top).
+    You almost never need to change this file.
+  -->
+
+  <!-- 1. LOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__box">
+      <span class="loader__rec"><i></i>REC</span>
+      <span class="loader__time" id="loaderTime">00:00:00:00</span>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor follower ring (effect 4) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__halo" id="curHalo"></span>
+    <span class="cursor__ring" id="curRing"></span>
+    <span class="cursor__dot" id="curDot"></span>
+  </div>
+
+  <!-- 2. NAVIGATION -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" id="navName" href="#top">MD SHEKHOR</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav__cta" href="#contact">Let’s talk</a>
+  </header>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <main>
+    <!-- 3. HERO -->
+    <section class="hero" id="top">
+      <!-- Hanging ID card (effect 1). The strap hangs from the top edge of the page. -->
+      <div class="id-stage" id="idStage">
+        <svg class="lanyard" aria-hidden="true">
+          <path id="strapPath" class="lanyard__strap" d=""></path>
+          <text class="lanyard__text"><textPath href="#strapPath" id="strapText"></textPath></text>
+        </svg>
+
+        <div class="card" id="card" role="img" aria-label="ID card. You can drag it.">
+          <div class="card__inner">
+            <div class="card__clip" aria-hidden="true"><span></span></div>
+            <div class="card__slot" aria-hidden="true"></div>
+            <div class="card__head"><span>CREW PASS</span><span class="card__rec"><i></i>REC</span></div>
+            <div class="card__photo">
+              <img id="cardPhoto" alt="" draggable="false" />
+              <span class="card__corner tl"></span><span class="card__corner tr"></span>
+              <span class="card__corner bl"></span><span class="card__corner br"></span>
+            </div>
+            <div class="card__role" id="cardRole"></div>
+            <div class="card__name" id="cardName"></div>
+            <div class="card__foot" aria-hidden="true"><span class="card__code" id="cardCode"></span><span class="card__bars"></span></div>
+            <div class="card__holo" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="id-hint" id="idHint">Grab the card ↑</p>
+      </div>
+
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <span class="badge"><i></i><span id="heroBadge">Available for opportunities</span></span>
+          <h1 class="hero__name" id="heroName">MD SHEKHOR</h1>
+          <p class="hero__title" id="heroTitle"></p>
+          <p class="hero__tagline" id="heroTagline"></p>
+          <div class="hero__cta">
+            <a class="btn btn--cream" href="#work">See my work</a>
+            <a class="btn btn--ghost" href="#contact">Contact me</a>
+          </div>
+          <ul class="chips" id="heroTools" aria-label="Software and tools"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MOVING SKILLS STRIP -->
+    <div class="strip" aria-label="Skills">
+      <div class="strip__track" id="stripTrack"></div>
+    </div>
+
+    <!-- 5. WORK & PROFESSIONAL ACTIVITIES -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="label" id="workLabel">01 — Work &amp; professional activities</p>
+        <h2 class="h2" id="workTitle"></h2>
+        <p class="lead" id="workIntro"></p>
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. SKILLS & TOOLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <p class="label" id="skillsLabel">02 — Skills &amp; tools</p>
+        <h2 class="h2" id="skillsTitle"></h2>
+        <div class="skill-grid" id="skillGrid"></div>
+        <p class="label label--small">Software I use</p>
+        <ul class="chips chips--big" id="toolBadges"></ul>
+      </div>
+    </section>
+
+    <!-- 7. PROCESS -->
+    <section class="section" id="process">
+      <div class="wrap">
+        <p class="label" id="processLabel">03 — Process</p>
+        <h2 class="h2" id="processTitle"></h2>
+        <div class="timeline" id="timeline" aria-hidden="true">
+          <div class="timeline__rows" id="timelineRows"></div>
+          <span class="timeline__head"></span>
+        </div>
+        <ol class="steps" id="processSteps"></ol>
+      </div>
+    </section>
+
+    <!-- 8. ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <!-- Superhero mask reveal (effect 2) -->
+        <div class="reveal" id="reveal">
+          <div class="reveal__frame" id="revealFrame">
+            <img id="revealNormal" alt="Portrait of MD SHEKHOR" draggable="false" />
+            <div class="reveal__hero" id="revealLayer"><img id="revealHero" alt="" draggable="false" /></div>
+            <span class="reveal__ring" id="revealRing"></span>
+          </div>
+          <p class="reveal__hint">Hover the photo · tap and drag on phones</p>
+        </div>
+
+        <div class="about__text">
+          <p class="label" id="aboutLabel">04 — About</p>
+          <h2 class="h2" id="aboutTitle"></h2>
+          <p class="lead" id="aboutText"></p>
+          <ul class="pills" id="strengths"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card">
+          <p class="label label--dark" id="contactLabel">05 — Contact</p>
+          <h2 class="h2 h2--dark" id="contactTitle"></h2>
+          <p class="contact-card__sub" id="contactSub"></p>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div>
+                <span class="contact-row__label">Email</span>
+                <a class="contact-row__value" id="emailLink" href="#"></a>
+              </div>
+              <button class="copy-btn" id="copyEmail" type="button">Copy email</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <span class="contact-row__label">WhatsApp</span>
+                <span class="contact-row__value" id="waText"></span>
+              </div>
+              <a class="copy-btn copy-btn--green" id="waLink" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+            </div>
+          </div>
+
+          <ul class="socials" id="socials" aria-label="Social media"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span id="footerName">MD SHEKHOR</span>
+      <span id="footerNote"></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- 3D "LET'S COLLAB" goo button (effect 3).
+       Credit: Venom Button by exteestudio (MIT licence). Keep the LICENSE file. -->
+  <iframe class="venom-frame" id="venomFrame" title="Let’s collab button" aria-hidden="true" tabindex="-1"></iframe>
+  <a class="venom-hit" id="venomHit" href="#contact">LET’S COLLAB</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
